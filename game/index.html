@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Metro Rush — Courier Bike Arcade</title>
+<style>
+  html,body{margin:0;padding:0;background:#1b1e24;height:100%;font-family:Arial,Helvetica,sans-serif}
+  #wrap{max-width:1280px;margin:0 auto;position:relative}
+  canvas{display:block;width:100%;height:auto;background:#3a3f46}
+  .btn{position:absolute;left:50%;transform:translateX(-50%);bottom:64px;padding:14px 34px;
+    font-size:22px;font-weight:900;letter-spacing:2px;color:#062a2a;background:#ffd23f;
+    border:4px solid #111;border-radius:10px;cursor:pointer;box-shadow:0 4px 0 #111}
+  .btn:hover{background:#ffe066}
+  #muteBtn{position:absolute;bottom:10px;right:10px;padding:6px 12px;font-size:14px;font-weight:700;
+    color:#fff;background:rgba(0,0,0,.45);border:2px solid #fff;border-radius:8px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <button id="startBtn" class="btn" type="button">START DELIVERY</button>
+  <button id="restartBtn" class="btn" type="button" style="display:none">RESTART&nbsp;↻</button>
+  <button id="muteBtn" type="button">SOUND: ON</button>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
